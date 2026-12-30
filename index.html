@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Store text, images and videos as chess games, and get them back." />
+    <title>ChessDrive</title>
+    <link rel="icon" type="image/svg+xml" href="/src/pieces/wN.svg" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <div class="app">
+      <aside class="side">
+        <header class="brand">
+          <img src="/src/pieces/wN.svg" alt="" width="36" height="36" />
+          <h1>ChessDrive</h1>
+        </header>
+        <div class="tabs" role="tablist" aria-label="What to do">
+          <button id="encode-tab" role="tab" aria-controls="encode" aria-selected="true">Encode</button>
+          <button id="decode-tab" role="tab" aria-controls="decode" aria-selected="false" tabindex="-1">Decode</button>
+        </div>
+        <section id="encode" class="panel" role="tabpanel" aria-labelledby="encode-tab"></section>
+        <section id="decode" class="panel" role="tabpanel" aria-labelledby="decode-tab" hidden></section>
+      </aside>
+      <main id="table" class="table" aria-label="Chess board"></main>
+      <section id="sheet" class="sheet" aria-label="Moves and games"></section>
+    </div>
+  </body>
+</html>
